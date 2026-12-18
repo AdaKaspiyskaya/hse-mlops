@@ -1,0 +1,10 @@
+.env
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+*.bundle
+SOURCE_VERSION.txt
+certs/*.crt
+!certs/russian_trusted_root_ca_pem.crt
+certs/*.pem

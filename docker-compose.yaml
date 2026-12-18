@@ -1,0 +1,76 @@
+name: daria-mlops-hw3
+x-common: &common
+  image: daria-mlops-hw3:1.0
+  env_file: .env
+  environment:
+    DATABASE_URL: postgresql://hw3:${POSTGRES_PASSWORD:?create .env}@db:5432/hw3
+    DOMAIN_URL: http://domain:8000
+    OTEL_EXPORTER_OTLP_ENDPOINT: http://jaeger:4318
+    FASTEMBED_CACHE_PATH: /models
+    CONFIG: ${CONFIG:-baseline}
+  volumes:
+    - ./app:/app/app:ro
+    - ./configs:/app/configs:ro
+    - ./data:/app/data:ro
+    - ./tests:/app/tests:ro
+    - ./pytest.ini:/app/pytest.ini:ro
+    - ./tools:/app/tools:ro
+    - ./certs:/app/certs:ro
+    - ./reports:/app/reports
+    - model-cache:/models
+  depends_on:
+    db:
+      condition: service_healthy
+  restart: unless-stopped
+services:
+  db:
+    image: pgvector/pgvector:0.8.0-pg16
+    environment:
+      POSTGRES_DB: hw3
+      POSTGRES_USER: hw3
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?create .env}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U hw3 -d hw3']
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  domain:
+    <<: *common
+    command: [uvicorn, app.domain:app, --host, 0.0.0.0, --port, '8000']
+    ports:
+      - '127.0.0.1:${DOMAIN_PORT:-8084}:8000'
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  agent:
+    <<: *common
+    build: .
+    ports:
+      - '127.0.0.1:${APP_PORT:-8083}:8000'
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://localhost:8000/health/live')"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+      start_period: 30s
+  jaeger:
+    image: jaegertracing/all-in-one:1.65.0
+    user: '0:0'
+    environment:
+      COLLECTOR_OTLP_ENABLED: 'true'
+      SPAN_STORAGE_TYPE: badger
+      BADGER_EPHEMERAL: 'false'
+      BADGER_DIRECTORY_VALUE: /badger/data
+      BADGER_DIRECTORY_KEY: /badger/key
+    volumes:
+      - trace-data:/badger
+    ports:
+      - '127.0.0.1:${TRACE_PORT:-16686}:16686'
+volumes:
+  postgres-data:
+  model-cache:
+  trace-data:

@@ -1,0 +1,727 @@
+{
+  "excluded_from_final_load": true,
+  "reason": "Accidental overlap of concurrency levels; stopped and repeated sequentially",
+  "groups": {
+    "load-3a54da7436014634a29567149d986b01": [
+      {
+        "request_id": "cad9b048980f46e6844a978975c7b1fc",
+        "state": "completed",
+        "duration": 4.983770022000499,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 1.1603664459998981,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 3.7507052470000417,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "36544cee5adf48d09bc14176ccafd861",
+        "state": "completed",
+        "duration": 3.114925009000217,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 1.8351980850002292,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 1.203393621000032,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "113b459689904c7aade7c45b632fd4f3",
+        "state": "completed",
+        "duration": 2.8217921140003455,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 2.1251231180003742,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 0.6243243369999618,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "3afbd198aa3b4a4e85079102c7c1a0a1",
+        "state": "completed",
+        "duration": 3.235279912000806,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 0.6328897539997342,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 2.5500445809993835,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "7938d9069ae348ccb86a09b7108073a4",
+        "state": "completed",
+        "duration": 2.4040990510002302,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 1.2559830950003743,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 1.0493447429998923,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "3d5784c28d884c88bd7d58de876b72b9",
+        "state": "completed",
+        "duration": 2.3804536309999094,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 1.5474652169996261,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 0.7694587589994626,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "dfe514b5f3f24271aae0229c4cce3fd2",
+        "state": "completed",
+        "duration": 23.194519380999736,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 22.4478305370003,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 0.6803140729998631,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "469ad356eb82412e8e2ee296b5925525",
+        "state": "completed",
+        "duration": 1.57620145600049,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 0.4203970099997605,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 1.1088404669999363,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "33e4d0ed5fbb4e5eba2a78ccb4f2556b",
+        "state": "completed",
+        "duration": 4.24241039699973,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 1.146846777999599,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 3.00796149100006,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "9ebd470141514e3999e2388671b749ec",
+        "state": "completed",
+        "duration": 2.310938661000364,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 1.5988334260000556,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 0.6409304399994653,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "35efdd750b5c4ea8b5f7fb24e4360fd0",
+        "state": "completed",
+        "duration": 2.0182969200004663,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 1.0264590520000638,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 0.9291749149997486,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "eb5c0a5b4eec4dc7a6fce6066f194643",
+        "state": "completed",
+        "duration": 12.669452502999775,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 1.2381455650001953,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 11.38078125300035,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "3a16939612fc47ea8d0562c893d6418c",
+        "state": "completed",
+        "duration": 5.003576084000088,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 2.362823264999861,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 2.5365274300002056,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "e2abb01b7a51459b85211098f8f9fd24",
+        "state": "completed",
+        "duration": 11.058253719000277,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 5.514375108999957,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 5.480097955999554,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "1dd41375991443bd99c7e0990cccdf35",
+        "state": "completed",
+        "duration": 16.49505092399977,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 5.832496932999675,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 10.57490834499913,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "61a674040e9c470894d01dd276dd1f70",
+        "state": "completed",
+        "duration": 11.96151043899954,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 6.448991666999973,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 5.461175791000642,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "fe30d672a0c3481581085d939b1f85f3",
+        "state": "completed",
+        "duration": 21.963425066000127,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 7.109950448999371,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 14.758626214000287,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "d2e2c51bd8d442aeac3d90ad7f21290c",
+        "state": "cancelled",
+        "duration": 2.3320978479996484,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 2.296180459000425,
+            "state": "cancelled",
+            "error": null
+          }
+        ]
+      }
+    ],
+    "load-1c0e9f09163549fd90026f98f707942a": [
+      {
+        "request_id": "7cb67991962b49beb82304197f0650b2",
+        "state": "completed",
+        "duration": 4.607906911999635,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 2.101310375000139,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 2.443097428999863,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "46cb79b4e4b54360ae4d06c5b5b5ec63",
+        "state": "completed",
+        "duration": 8.10568402700028,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 2.8287976279998475,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 5.083869447999859,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "4df51fa421804918820dac5a149bca88",
+        "state": "completed",
+        "duration": 9.807317896000313,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 3.290588093000224,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 6.383541797000362,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "b7a11992703e4b1a9d9b47dd955a502c",
+        "state": "completed",
+        "duration": 11.186604710999745,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 4.461171830000239,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 6.604885040999761,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "fed4b61e0329488983bf096bb04f1ead",
+        "state": "completed",
+        "duration": 11.724044157999742,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 5.725911731000451,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 5.861494413999935,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "7817d344b39f4afbbc9e25e081107eee",
+        "state": "completed",
+        "duration": 13.540911348999543,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 5.819980321000003,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 7.652108845999464,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "864337be7ef74b388a1fb634972c405b",
+        "state": "completed",
+        "duration": 12.821529916000145,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 5.122303144999933,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 7.630941192999671,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "7faec7b56fcf4f6385bcd8f05e83cf61",
+        "state": "completed",
+        "duration": 12.554203880999921,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 4.591610821999893,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 7.91947368900037,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "f61491aecde54bdd8960e9fe84327af5",
+        "state": "completed",
+        "duration": 16.328895955999542,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 5.208716133999587,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 11.014839407000181,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "133afd1019a74aefb3f409ff6311adba",
+        "state": "completed",
+        "duration": 14.773761600999933,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 8.76433003999955,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 5.938246463999349,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "97beed45697343faa9521ad7fa2fa43f",
+        "state": "completed",
+        "duration": 14.751487139999881,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 9.240728027999467,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 5.437192137000238,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "e55b737d7ae8401ca3f7f891b122c862",
+        "state": "completed",
+        "duration": 14.51882946599926,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 9.465511443999276,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 5.003674205999232,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "cdec3a7a3f534319955caf2635bc8409",
+        "state": "completed",
+        "duration": 11.01380038500065,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 5.957644879999862,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 4.8876266340002985,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "1cd7c38dba564451828a10d680b1962e",
+        "state": "completed",
+        "duration": 12.758317090000673,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 7.457141638000394,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 5.2377426670000204,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "4c3e7ee6240246a4a6734235134e9ef9",
+        "state": "completed",
+        "duration": 13.188182496000081,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 7.403628144000322,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 5.710400302999915,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "c743c153f0424ffeb09a9db62a54246a",
+        "state": "completed",
+        "duration": 13.762492965000092,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 6.741473304000465,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 6.975436650999654,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "79c5e7455cab46b185c9bd7299d72b44",
+        "state": "completed",
+        "duration": 21.383489204000398,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 6.938365675999194,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 14.342744638999648,
+            "state": "completed",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "a3d9a7e8afe9488491b7721bf67e7a3d",
+        "state": "cancelled",
+        "duration": 16.381257007000386,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 15.575876419999986,
+            "state": "completed",
+            "error": null
+          },
+          {
+            "purpose": "answer",
+            "duration": 0.750181153000085,
+            "state": "cancelled",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "446a14099520452ab39d5d8f566fc3da",
+        "state": "cancelled",
+        "duration": 14.877838360999704,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 14.834420495000813,
+            "state": "cancelled",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "6356f9d9a7a341f78ab6c7521089851a",
+        "state": "cancelled",
+        "duration": 13.32387408500017,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 13.284432038000887,
+            "state": "cancelled",
+            "error": null
+          }
+        ]
+      },
+      {
+        "request_id": "5929a584898d45a0bcf29c4fa3d575f3",
+        "state": "cancelled",
+        "duration": 4.555224279999493,
+        "calls": [
+          {
+            "purpose": "plan",
+            "duration": 4.510980975999701,
+            "state": "cancelled",
+            "error": null
+          }
+        ]
+      }
+    ]
+  }
+}

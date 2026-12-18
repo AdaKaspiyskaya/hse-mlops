@@ -1,0 +1,5 @@
+{
+  "status": "Completed shared manual audit of 12 verdicts, including two disagreements",
+  "authoritative_file": "../../human_audit.json",
+  "note": "The 12 reviewed examples are explicitly identified in the shared file; not every scenario was manually rated."
+}

@@ -1,0 +1,12 @@
+{
+  "source": "runs/20261218T115350Z-load-baseline-8.json",
+  "purpose": "Separate real 429 quota probe; excluded from primary 90 load requests",
+  "provider_concurrency": 2,
+  "normal_provider_concurrency": 1,
+  "requests": 8,
+  "successes": 2,
+  "errors": 6,
+  "observed_http_429": 18,
+  "restored_normal_profile": true,
+  "command": "docker compose -f docker-compose.yaml -f configs/quota_probe.compose.yaml up -d --no-build --force-recreate --wait agent; docker compose exec -T domain python -m tools.load --config baseline --concurrency 8 --requests 8"
+}

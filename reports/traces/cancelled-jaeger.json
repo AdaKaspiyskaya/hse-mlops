@@ -1,0 +1,179 @@
+[
+  {
+    "request_id": "7ef0cd11e1244f31a872267ebd0bfda6",
+    "jaeger": {
+      "data": [
+        {
+          "traceID": "50b1e1c1617bfbb00566f53d76cae2d5",
+          "spans": [
+            {
+              "traceID": "50b1e1c1617bfbb00566f53d76cae2d5",
+              "spanID": "0635a5a8da230473",
+              "operationName": "history",
+              "references": [
+                {
+                  "refType": "CHILD_OF",
+                  "traceID": "50b1e1c1617bfbb00566f53d76cae2d5",
+                  "spanID": "eb2e8663297edfc5"
+                }
+              ],
+              "startTime": 1797594755850722,
+              "duration": 5074,
+              "tags": [
+                {
+                  "key": "config.version",
+                  "type": "string",
+                  "value": "baseline-v1"
+                },
+                {
+                  "key": "internal.span.format",
+                  "type": "string",
+                  "value": "otlp"
+                },
+                {
+                  "key": "otel.scope.name",
+                  "type": "string",
+                  "value": "nimbusdesk"
+                },
+                {
+                  "key": "request.id",
+                  "type": "string",
+                  "value": "7ef0cd11e1244f31a872267ebd0bfda6"
+                },
+                {
+                  "key": "span.kind",
+                  "type": "string",
+                  "value": "internal"
+                }
+              ],
+              "logs": [],
+              "processID": "p1",
+              "warnings": [
+                "invalid parent span IDs=eb2e8663297edfc5; skipping clock skew adjustment"
+              ]
+            },
+            {
+              "traceID": "50b1e1c1617bfbb00566f53d76cae2d5",
+              "spanID": "be2edfe6abb4314e",
+              "operationName": "memory",
+              "references": [
+                {
+                  "refType": "CHILD_OF",
+                  "traceID": "50b1e1c1617bfbb00566f53d76cae2d5",
+                  "spanID": "eb2e8663297edfc5"
+                }
+              ],
+              "startTime": 1797594755855906,
+              "duration": 13003,
+              "tags": [
+                {
+                  "key": "config.version",
+                  "type": "string",
+                  "value": "baseline-v1"
+                },
+                {
+                  "key": "internal.span.format",
+                  "type": "string",
+                  "value": "otlp"
+                },
+                {
+                  "key": "otel.scope.name",
+                  "type": "string",
+                  "value": "nimbusdesk"
+                },
+                {
+                  "key": "request.id",
+                  "type": "string",
+                  "value": "7ef0cd11e1244f31a872267ebd0bfda6"
+                },
+                {
+                  "key": "span.kind",
+                  "type": "string",
+                  "value": "internal"
+                }
+              ],
+              "logs": [],
+              "processID": "p1",
+              "warnings": [
+                "invalid parent span IDs=eb2e8663297edfc5; skipping clock skew adjustment"
+              ]
+            },
+            {
+              "traceID": "50b1e1c1617bfbb00566f53d76cae2d5",
+              "spanID": "9008ef3099d0e28f",
+              "operationName": "retrieval",
+              "references": [
+                {
+                  "refType": "CHILD_OF",
+                  "traceID": "50b1e1c1617bfbb00566f53d76cae2d5",
+                  "spanID": "eb2e8663297edfc5"
+                }
+              ],
+              "startTime": 1797594755869030,
+              "duration": 13082,
+              "tags": [
+                {
+                  "key": "config.version",
+                  "type": "string",
+                  "value": "baseline-v1"
+                },
+                {
+                  "key": "internal.span.format",
+                  "type": "string",
+                  "value": "otlp"
+                },
+                {
+                  "key": "otel.scope.name",
+                  "type": "string",
+                  "value": "nimbusdesk"
+                },
+                {
+                  "key": "request.id",
+                  "type": "string",
+                  "value": "7ef0cd11e1244f31a872267ebd0bfda6"
+                },
+                {
+                  "key": "span.kind",
+                  "type": "string",
+                  "value": "internal"
+                }
+              ],
+              "logs": [],
+              "processID": "p1",
+              "warnings": [
+                "invalid parent span IDs=eb2e8663297edfc5; skipping clock skew adjustment"
+              ]
+            }
+          ],
+          "processes": {
+            "p1": {
+              "serviceName": "nimbusdesk-agent",
+              "tags": [
+                {
+                  "key": "telemetry.sdk.language",
+                  "type": "string",
+                  "value": "python"
+                },
+                {
+                  "key": "telemetry.sdk.name",
+                  "type": "string",
+                  "value": "opentelemetry"
+                },
+                {
+                  "key": "telemetry.sdk.version",
+                  "type": "string",
+                  "value": "1.29.0"
+                }
+              ]
+            }
+          },
+          "warnings": null
+        }
+      ],
+      "total": 0,
+      "limit": 0,
+      "offset": 0,
+      "errors": null
+    }
+  }
+]

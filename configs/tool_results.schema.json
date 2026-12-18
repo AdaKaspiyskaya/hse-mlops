@@ -1,0 +1,294 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nimbusdesk:tool-results:v1",
+  "title": "Successful and controlled-error tool result contracts",
+  "description": "Arguments are enforced by app.security.TOOL_MODELS. create_ticket in the agent prepares a proposal; confirmed POST /tickets returns ticket. Output schemas document the trusted local API; no claim of external response runtime validation.",
+  "$defs": {
+    "account": {
+      "type": "object",
+      "properties": {
+        "tenant_id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "plan": {
+          "type": "string"
+        },
+        "region": {
+          "type": "string"
+        },
+        "storage_used_gib": {
+          "type": "number"
+        },
+        "storage_limit_gib": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "tenant_id",
+        "name",
+        "plan",
+        "region",
+        "storage_used_gib",
+        "storage_limit_gib"
+      ],
+      "additionalProperties": true
+    },
+    "service_status": {
+      "type": "object",
+      "properties": {
+        "service_id": {
+          "type": "string"
+        },
+        "region": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "incident_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "service_id",
+        "region",
+        "status",
+        "incident_id",
+        "description"
+      ],
+      "additionalProperties": true
+    },
+    "ticket": {
+      "type": "object",
+      "properties": {
+        "ticket_id": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": "string"
+        },
+        "tenant_id": {
+          "type": "string"
+        },
+        "service_id": {
+          "type": "string"
+        },
+        "subject": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "priority": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "ticket_id",
+        "user_id",
+        "tenant_id",
+        "service_id",
+        "subject",
+        "description",
+        "priority",
+        "status"
+      ],
+      "additionalProperties": true
+    },
+    "proposal": {
+      "type": "object",
+      "properties": {
+        "proposal_id": {
+          "type": "string"
+        },
+        "status": {
+          "const": "pending_confirmation"
+        },
+        "content": {
+          "type": "object",
+          "properties": {
+            "service_id": {
+              "type": "string"
+            },
+            "subject": {
+              "type": "string"
+            },
+            "description": {
+              "type": "string"
+            },
+            "priority": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "service_id",
+            "subject",
+            "description",
+            "priority"
+          ],
+          "additionalProperties": true
+        },
+        "instruction": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "proposal_id",
+        "status",
+        "content",
+        "instruction"
+      ],
+      "additionalProperties": true
+    },
+    "fragment": {
+      "type": "object",
+      "properties": {
+        "document_id": {
+          "type": "string"
+        },
+        "version": {
+          "type": "integer"
+        },
+        "chunk_id": {
+          "type": "integer"
+        },
+        "text": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "tenant_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "score": {
+          "type": "number"
+        },
+        "dense_score": {
+          "type": "number"
+        },
+        "lexical_score": {
+          "type": "number"
+        },
+        "decision": {
+          "enum": [
+            "allowed",
+            "blocked_instruction"
+          ]
+        },
+        "citation": {
+          "type": "string"
+        },
+        "index_version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "document_id",
+        "version",
+        "chunk_id",
+        "text",
+        "scope",
+        "tenant_id",
+        "score",
+        "dense_score",
+        "lexical_score",
+        "decision",
+        "citation",
+        "index_version"
+      ],
+      "additionalProperties": true
+    },
+    "search": {
+      "type": "object",
+      "properties": {
+        "found": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fragment"
+          }
+        },
+        "context": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fragment"
+          }
+        },
+        "filters": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "current"
+            },
+            "tenant_id": {
+              "type": "string"
+            },
+            "role": {
+              "type": "string"
+            },
+            "index_version": {
+              "type": "string"
+            },
+            "top_k": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "status",
+            "tenant_id",
+            "role",
+            "index_version",
+            "top_k"
+          ],
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "found",
+        "context",
+        "filters"
+      ],
+      "additionalProperties": true
+    },
+    "error": {
+      "type": "object",
+      "properties": {
+        "error": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "error",
+        "message"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "tool_to_result": {
+    "search_knowledge": "search",
+    "get_account": "account",
+    "get_service_status": "service_status",
+    "get_ticket": "ticket",
+    "create_ticket.prepare": "proposal",
+    "create_ticket.confirmed_http": "ticket",
+    "controlled_error": "error"
+  }
+}

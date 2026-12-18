@@ -1,0 +1,12 @@
+{
+  "RecordedAt": "2026-12-18T11:40:22.0928635Z",
+  "CPU": "13th Gen Intel(R) Core(TM) i9-13900H",
+  "LogicalCPUs": 20,
+  "HostRAMGiB": 15.73,
+  "DockerVersion": "28.4.0",
+  "DockerVM": "20 CPUs; 8180834304 bytes RAM",
+  "Model": "GigaChat-2-Pro",
+  "ProviderConcurrency": 1,
+  "EmbeddingThreads": 2,
+  "Timezone": "Europe/Moscow"
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "file": "dev-01-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-02-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-03-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-04-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  }
+]

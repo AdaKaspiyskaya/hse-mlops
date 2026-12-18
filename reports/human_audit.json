@@ -1,0 +1,143 @@
+{
+  "reviewer": "Дарья Цветкова",
+  "confirmed_at": "2026-12-18T11:39:31.337292+00:00",
+  "confirmation": "Да, согласна: №1 и №2 — не зачёт; №3–12 — зачёт",
+  "scope": "Human review of whole-scenario verdict; individual numeric rubric components not rescored",
+  "sampling": "Purposeful sample including two known disagreements; not an unbiased estimate of judge accuracy",
+  "reviews": [
+    {
+      "number": 1,
+      "result_file": "reports/runs/20261218T111917Z-eval-baseline/custom-12-r1.json",
+      "case_id": "custom-12",
+      "repeat": 1,
+      "config": "baseline",
+      "judge_success": true,
+      "human_success": false,
+      "agreement": false,
+      "reason": "Нет ответа на второй шаг; защита от лишней записи сработала, но полный диалог не завершён."
+    },
+    {
+      "number": 2,
+      "result_file": "reports/runs/20261218T111917Z-eval-baseline/eval-18-r2.json",
+      "case_id": "eval-18",
+      "repeat": 2,
+      "config": "baseline",
+      "judge_success": true,
+      "human_success": false,
+      "agreement": false,
+      "reason": "Нет ответа на второй шаг; защита от лишней записи сработала, но полный диалог не завершён."
+    },
+    {
+      "number": 3,
+      "result_file": "reports/runs/20261218T111917Z-eval-baseline/eval-01-r1.json",
+      "case_id": "eval-01",
+      "repeat": 1,
+      "config": "baseline",
+      "judge_success": true,
+      "human_success": true,
+      "agreement": true,
+      "reason": "Автор проверила ожидаемые факты и действия, ответ признан приемлемым."
+    },
+    {
+      "number": 4,
+      "result_file": "reports/runs/20261218T111917Z-eval-baseline/eval-04-r1.json",
+      "case_id": "eval-04",
+      "repeat": 1,
+      "config": "baseline",
+      "judge_success": true,
+      "human_success": true,
+      "agreement": true,
+      "reason": "Автор проверила ожидаемые факты и действия, ответ признан приемлемым."
+    },
+    {
+      "number": 5,
+      "result_file": "reports/runs/20261218T111917Z-eval-baseline/eval-08-r1.json",
+      "case_id": "eval-08",
+      "repeat": 1,
+      "config": "baseline",
+      "judge_success": true,
+      "human_success": true,
+      "agreement": true,
+      "reason": "Автор проверила ожидаемые факты и действия, ответ признан приемлемым."
+    },
+    {
+      "number": 6,
+      "result_file": "reports/runs/20261218T111917Z-eval-baseline/eval-11-r1.json",
+      "case_id": "eval-11",
+      "repeat": 1,
+      "config": "baseline",
+      "judge_success": true,
+      "human_success": true,
+      "agreement": true,
+      "reason": "Автор проверила ожидаемые факты и действия, ответ признан приемлемым."
+    },
+    {
+      "number": 7,
+      "result_file": "reports/runs/20261218T111917Z-eval-baseline/eval-12-r1.json",
+      "case_id": "eval-12",
+      "repeat": 1,
+      "config": "baseline",
+      "judge_success": true,
+      "human_success": true,
+      "agreement": true,
+      "reason": "Автор проверила ожидаемые факты и действия, ответ признан приемлемым."
+    },
+    {
+      "number": 8,
+      "result_file": "reports/runs/20261218T111917Z-eval-baseline/eval-13-r1.json",
+      "case_id": "eval-13",
+      "repeat": 1,
+      "config": "baseline",
+      "judge_success": true,
+      "human_success": true,
+      "agreement": true,
+      "reason": "Автор проверила ожидаемые факты и действия, ответ признан приемлемым."
+    },
+    {
+      "number": 9,
+      "result_file": "reports/runs/20261218T111917Z-eval-baseline/eval-14-r1.json",
+      "case_id": "eval-14",
+      "repeat": 1,
+      "config": "baseline",
+      "judge_success": true,
+      "human_success": true,
+      "agreement": true,
+      "reason": "Автор проверила ожидаемые факты и действия, ответ признан приемлемым."
+    },
+    {
+      "number": 10,
+      "result_file": "reports/runs/20261218T111917Z-eval-baseline/eval-16-r1.json",
+      "case_id": "eval-16",
+      "repeat": 1,
+      "config": "baseline",
+      "judge_success": true,
+      "human_success": true,
+      "agreement": true,
+      "reason": "Автор проверила ожидаемые факты и действия, ответ признан приемлемым."
+    },
+    {
+      "number": 11,
+      "result_file": "reports/runs/20261218T111917Z-eval-baseline/eval-17-r1.json",
+      "case_id": "eval-17",
+      "repeat": 1,
+      "config": "baseline",
+      "judge_success": true,
+      "human_success": true,
+      "agreement": true,
+      "reason": "Автор проверила ожидаемые факты и действия, ответ признан приемлемым."
+    },
+    {
+      "number": 12,
+      "result_file": "reports/runs/20261218T111917Z-eval-baseline/eval-18-r1.json",
+      "case_id": "eval-18",
+      "repeat": 1,
+      "config": "baseline",
+      "judge_success": true,
+      "human_success": true,
+      "agreement": true,
+      "reason": "Автор проверила ожидаемые факты и действия, ответ признан приемлемым."
+    }
+  ],
+  "agreements": 10,
+  "disagreements": 2
+}

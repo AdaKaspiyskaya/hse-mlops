@@ -1,0 +1,6 @@
+# Optional isolated quota experiment. Never used by make up or the release profile.
+# Normal Freemium operation remains LLM_CONCURRENCY=1.
+services:
+  agent:
+    environment:
+      LLM_CONCURRENCY: '2'

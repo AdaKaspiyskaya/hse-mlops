@@ -1,0 +1,58 @@
+[
+  {
+    "file": "dev-01-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-08-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-12-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-16-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-17-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-18-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-22-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  }
+]

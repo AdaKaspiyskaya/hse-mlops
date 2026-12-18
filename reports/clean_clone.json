@@ -1,0 +1,42 @@
+{
+  "project": "daria-hw3-cleancheck",
+  "code_sha256": "cda24069c90dec7d3f4c856159bca93832b843f76fd0b89b1b7037e6cacbc5b4",
+  "corpus_sha256": "93cc92b97059436f7b93ae801407b816ed42e13dcf5f752eb748ee3b31043d48",
+  "service_fixture_sha256": "571b6079805ef01ba11b5133d891bcad5383c476d8e473b35f4d6e5865575d4b",
+  "build_from_requirements_lock": true,
+  "empty_separate_volumes": true,
+  "seed_repetitions": 2,
+  "observed_seed_output_each_time": {
+    "seeded": true,
+    "documents": 27,
+    "chunks": 27
+  },
+  "counts_after_tests": {
+    "agent.documents": 27,
+    "agent.chunks": 27
+  },
+  "tests": {
+    "passed": 46,
+    "failed": 0,
+    "skipped": 0,
+    "duration_seconds": 3.67,
+    "junit": "clean-clone-tests.xml"
+  },
+  "llm_credentials_copied": false,
+  "llm_health": "unavailable: credentials not configured (expected)",
+  "core_dependencies": "healthy",
+  "ports": {
+    "agent": 8093,
+    "domain": 8094,
+    "jaeger": 16696
+  },
+  "commands": [
+    "python tools/init_env.py",
+    "docker compose -p daria-hw3-cleancheck build agent",
+    "docker compose -p daria-hw3-cleancheck up -d --no-build --wait --wait-timeout 120",
+    "docker compose -p daria-hw3-cleancheck exec -T agent python -m tools.manage seed (twice)",
+    "docker compose -p daria-hw3-cleancheck exec -T agent python -m tools.manage health",
+    "docker compose -p daria-hw3-cleancheck exec -T agent python -m pytest tests -q --junitxml=/app/reports/clean-clone-tests.xml"
+  ],
+  "source_commit": "2ad38199f20f4d19ca6060feccad342c5de5751ae1c4cf9d4f283bee3bce3bda"
+}

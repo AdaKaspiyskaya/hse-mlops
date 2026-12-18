@@ -1,0 +1,98 @@
+[
+  {
+    "file": "dev-01-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-02-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-03-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-04-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-05-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-06-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-07-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-08-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-09-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-10-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-11-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-12-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  }
+]

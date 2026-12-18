@@ -1,0 +1,50 @@
+[
+  {
+    "file": "dev-11-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-14-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-16-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-17-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-19-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  },
+  {
+    "file": "dev-21-r1.json",
+    "agree_with_judge": null,
+    "facts_score": null,
+    "grounding_score": null,
+    "scenario_success": null,
+    "reason": ""
+  }
+]

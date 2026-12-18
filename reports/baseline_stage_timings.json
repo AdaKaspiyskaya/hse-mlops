@@ -1,0 +1,67 @@
+{
+  "history": {
+    "count": 80,
+    "p50_seconds": 0.005311402500183249,
+    "p95_seconds": 0.006629642000007152
+  },
+  "memory": {
+    "count": 80,
+    "p50_seconds": 0.014311392000081469,
+    "p95_seconds": 0.019020227000055456
+  },
+  "retrieval": {
+    "count": 80,
+    "p50_seconds": 0.014372974999787402,
+    "p95_seconds": 0.01714399999991656
+  },
+  "llm.plan": {
+    "count": 80,
+    "p50_seconds": 1.53052275500022,
+    "p95_seconds": 3.187267774999782
+  },
+  "tool.get_ticket": {
+    "count": 8,
+    "p50_seconds": 0.022556405500154142,
+    "p95_seconds": 0.07799212400004762
+  },
+  "llm.answer": {
+    "count": 80,
+    "p50_seconds": 1.125643857499881,
+    "p95_seconds": 2.6106863380000505
+  },
+  "agent.request": {
+    "count": 80,
+    "p50_seconds": 2.940481233499895,
+    "p95_seconds": 4.932790511999883
+  },
+  "commit_result": {
+    "count": 78,
+    "p50_seconds": 0.008531516499942882,
+    "p95_seconds": 0.010137738000139507
+  },
+  "llm.plan_repair": {
+    "count": 2,
+    "p50_seconds": 1.4977838459999475,
+    "p95_seconds": 2.033265695999944
+  },
+  "tool.get_account": {
+    "count": 16,
+    "p50_seconds": 0.022148221499946885,
+    "p95_seconds": 0.15183272400008718
+  },
+  "tool.create_ticket": {
+    "count": 22,
+    "p50_seconds": 0.008480216000180008,
+    "p95_seconds": 0.010504794000098627
+  },
+  "tool.get_service_status": {
+    "count": 4,
+    "p50_seconds": 0.02719673199976569,
+    "p95_seconds": 0.08372785899973678
+  },
+  "tool.search_knowledge": {
+    "count": 7,
+    "p50_seconds": 0.015475803000299493,
+    "p95_seconds": 0.0179819499999212
+  }
+}

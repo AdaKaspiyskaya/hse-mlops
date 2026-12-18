@@ -1,0 +1,5 @@
+{
+  "extends": "baseline",
+  "version": "candidate-v1",
+  "search_mode": "hybrid"
+}

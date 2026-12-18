@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Preserve fixture bytes used in the published experimental fingerprints.
+data/knowledge.jsonl text eol=crlf
+data/service_state.json text eol=crlf
+*.png binary
+*.zip binary
